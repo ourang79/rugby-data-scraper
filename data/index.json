@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-23T00:35:12Z",
+  "last_update": "2026-11-30T01:46:39Z",
   "territorial": "Castilla y León",
   "torneos": [
     {
@@ -8,7 +8,7 @@
       "file": "521.json",
       "equipos": 0,
       "partidos": 0,
-      "anotadores": 78
+      "anotadores": 0
     }
   ]
 }
